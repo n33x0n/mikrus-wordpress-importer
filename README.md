@@ -85,4 +85,12 @@ Follow the interactive prompts to enter:
 
 ## Support
 
-This tool is designed specifically for migrating WordPress installations to Mikr.us servers with the Docker setup described in the documentation. Modifications may be needed for other hosting environments.# mikrus-wordpress-importer
+This tool is designed specifically for migrating WordPress installations to Mikr.us servers with the Docker setup described in the documentation. Modifications may be needed for other hosting environments.
+
+## License
+
+MIT License - see [LICENSE.md](LICENSE.md) for details.
+
+## Author
+
+**Tomasz Lebioda** — [tomlebioda.com](https://tomlebioda.com) — [hello@tomlebioda.com](mailto:hello@tomlebioda.com)

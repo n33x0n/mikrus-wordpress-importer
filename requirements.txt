@@ -1,0 +1,6 @@
+# Requirements for WordPress Migration Tool
+# Note: The main script uses only built-in Python libraries
+# Additional requirements would be added here if needed
+
+# For database connections (optional, only if using remote connection method)
+PyMySQL>=1.0.2
